@@ -1,0 +1,9 @@
+We are looking for a Junior Python Developer.
+
+Required skills:
+Python, SQL, Machine Learning, Pandas,
+NumPy, Scikit-learn, Data Analysis,
+Problem Solving, Communication.
+
+Candidates should have basic programming
+knowledge and interest in software development.

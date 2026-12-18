@@ -1,0 +1,11 @@
+Rank,ID,Category,Overall_Score,Matched_Skills,Missing_Skills
+1,18448085,AUTOMOBILE,35.43,"python, sql, pandas, numpy, scikit learn, data analysis, problem solving","machine learning, communication"
+2,12011623,ENGINEERING,31.8,"python, sql, machine learning, pandas, data analysis","numpy, scikit learn, problem solving, communication"
+3,62994611,AGRICULTURE,28.28,"python, sql, pandas, scikit learn, communication","machine learning, numpy, data analysis, problem solving"
+4,21156767,CONSULTANT,28.15,"python, sql, machine learning, data analysis","pandas, numpy, scikit learn, problem solving, communication"
+5,22946204,AUTOMOBILE,26.36,"python, sql, machine learning, data analysis","pandas, numpy, scikit learn, problem solving, communication"
+6,34953092,BANKING,23.08,"python, sql, machine learning","pandas, numpy, scikit learn, data analysis, problem solving, communication"
+7,12351749,SALES,22.13,"machine learning, data analysis, problem solving, communication","python, sql, pandas, numpy, scikit learn"
+8,13405733,INFORMATION-TECHNOLOGY,21.25,"python, sql, problem solving, communication","machine learning, pandas, numpy, scikit learn, data analysis"
+9,50328713,ENGINEERING,21.23,"python, sql, machine learning, pandas, scikit learn","numpy, data analysis, problem solving, communication"
+10,25397102,BUSINESS-DEVELOPMENT,20.96,"python, sql, problem solving, communication","machine learning, pandas, numpy, scikit learn, data analysis"
